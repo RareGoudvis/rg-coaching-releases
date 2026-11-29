@@ -56,6 +56,14 @@ Het enige wat de app via het internet doet, is vragen of er een nieuwere versie 
 
 Per stabiele versie, de nieuwste bovenaan. De volledige notities per uitgave staan onder [Releases](https://github.com/RareGoudvis/rg-coaching-releases/releases).
 
+### 1.1.1 — 29 november 2026
+
+Kortere links, en een wedstrijdscherm voor één duim.
+
+- **Nieuw:** de link van een wedstrijd is half zo lang, dus de QR-code leest sneller. Oude links blijven werken; zegt je gsm *"nieuwer dan de app"*, tik dan *Herlaad de app*.
+- **Nieuw:** langs de lijn een groene doelpuntknop voor ons en een rode voor de tegenstander, ongedaan maken als pijltje naast *Pauze*, een aftelklok tot de volgende wissel en, achter ⋯, de speeltijd per speler met zijn plaats per periode.
+- **Nieuw:** Bootroom Mobile opent op volledig scherm, en de uitslag voor de ouders heeft geen lege logo-rondjes meer.
+
 ### 1.1.0 — 29 november 2026
 
 Je training en je wedstrijd op je gsm: Bootroom Mobile.
