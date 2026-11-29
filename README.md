@@ -48,11 +48,22 @@ Bootroom bewaart alles lokaal. Er is geen account, geen telemetrie en geen stati
 
 Het enige wat de app via het internet doet, is vragen of er een nieuwere versie is: een gewone, anonieme GET naar `https://api.github.com/repos/RareGoudvis/rg-coaching-releases/releases`. Daarbij verstuurt hij niets over jou: geen versienummer, geen gebruiker, geen gegevens.
 
+**Bootroom Mobile** (sinds 1.1.0) staat op `https://raregoudvis.github.io/bootroom/`. Kies je *Naar gsm…*, dan maakt Bootroom op je eigen computer een link waarin het plan zelf zit, na de `#`. Een browser stuurt dat deel nooit naar een server: de website krijgt geen enkele naam of plan te zien, en wat je op je gsm doet (wissels, doelpunten) blijft op die gsm. In een link staan alleen voornamen.
+
 **Waarom een aparte repo?** De broncode van de app staat in een privérepo. Een app kan de nieuwste versie alleen zonder aanmelding opvragen als de uitgaven publiek staan, dus staan de installers hier, in een aparte publieke repo zonder broncode.
 
 ## Wijzigingen
 
 Per stabiele versie, de nieuwste bovenaan. De volledige notities per uitgave staan onder [Releases](https://github.com/RareGoudvis/rg-coaching-releases/releases).
+
+### 1.1.0 — 29 november 2026
+
+Je training en je wedstrijd op je gsm: Bootroom Mobile.
+
+- **Nieuw:** *Naar gsm…* bij elke wedstrijd en training: scan de QR-code of stuur de link via WhatsApp. Het plan zit in de link zelf, zonder account en zonder server.
+- **Nieuw:** een training lezen op het veld: per oefening de tekening, de organisatie en de coachingpunten.
+- **Nieuw:** een wedstrijd begeleiden: klok, een melding bij elke wissel, wissels aanpassen, speelminuten per speler, doelpunten en assists, ook zonder bereik.
+- **Nieuw:** na de wedstrijd een uitslag-afbeelding in de stijl van je affiche, klaar voor de WhatsApp-groep van de ouders.
 
 ### 1.0.1 — 26 november 2026
 
